@@ -100,14 +100,14 @@
         level += 1;
         statusText.textContent = `第一名獲勝！獲得 1 顆星星｜目前星星：${stars}`;
         setTimeout(() => {
-          statusText.textContent = `第 level關｜星星：{stars}`;
+          statusText.textContent = `第 ${level} 關｜星星：${stars}`;
           resetLevel();
         }, 1400);
       } else if (bots.some(b => b.x >= goalX)) {
         finished = true;
-        statusText.textContent = `其他球球先到了！再挑戰一次｜第 level關｜星星：{stars}`;
+        statusText.textContent = `其他球球先到了！再挑戰一次｜第 ${level} 關｜星星：${stars}`;
         setTimeout(() => {
-          statusText.textContent = `第 level關｜星星：{stars}`;
+          statusText.textContent = `第 ${level} 關｜星星：${stars}`;
           resetLevel();
         }, 1400);
       }
